@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fresh, feel-good food made with love at The Little Ladle.">
+  <title>The Little Ladle | Good food, good mood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="The Little Ladle home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>The Little <strong>Ladle</strong></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About us</a>
+        <a href="#contact">Contact</a>
+        <a class="cart-link" href="#menu">Your cart <span id="cart-count" class="cart-count" aria-live="polite">0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✳</span> GOOD FOOD, GOOD MOOD</p>
+          <h1>A little joy<br>on <span>every plate.</span></h1>
+          <p class="hero-intro">Fresh ingredients, big-hearted cooking, and the kind of comfort food that makes an ordinary day feel special.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#about">Our little story <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note">
+            <div class="avatar-stack" aria-hidden="true"><span>☺</span><span>☺</span><span>☺</span></div>
+            <p><strong>Made fresh, always.</strong><br><span>Local ingredients. Lots of love.</span></p>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-photo">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="A colorful, freshly prepared salad bowl">
+          </div>
+          <div class="photo-sticker" aria-label="Freshly made with love">FRESH<br><span>♥</span><br>DAILY</div>
+          <div class="floating-note"><span aria-hidden="true">✿</span> Your happy place<br>for happy plates</div>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A MENU MADE TO MAKE YOU SMILE</p>
+            <h2>Find your <span>favorite.</span></h2>
+          </div>
+          <p class="section-description">A few of our most-loved bites, made from scratch and served with a side of sunshine.</p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter menu by category">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Everything</button>
+          <button class="filter-button" type="button" data-filter="veg" aria-pressed="false">Veggie</button>
+          <button class="filter-button" type="button" data-filter="non-veg" aria-pressed="false">Non-veg</button>
+          <button class="filter-button" type="button" data-filter="dessert" aria-pressed="false">Desserts</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <article class="menu-card" data-category="veg">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="Garden crunch salad with fresh vegetables"><span class="category-tag">Veggie</span></div>
+            <div class="card-content"><div class="card-title"><h3>Garden Crunch Bowl</h3><span class="price">$12</span></div><p>Greens, avocado, roasted chickpeas, and our zippy lemon dressing.</p><button class="add-button" type="button" data-item="Garden Crunch Bowl">Add to cart <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="menu-card" data-category="non-veg">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=800&q=80" alt="Grilled chicken served with vegetables"><span class="category-tag tag-coral">Non-veg</span></div>
+            <div class="card-content"><div class="card-title"><h3>Sunny Side Chicken</h3><span class="price">$16</span></div><p>Herb-grilled chicken, buttery mash, and bright seasonal greens.</p><button class="add-button" type="button" data-item="Sunny Side Chicken">Add to cart <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="menu-card" data-category="dessert">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80" alt="Scoops of creamy ice cream with toppings"><span class="category-tag tag-lilac">Dessert</span></div>
+            <div class="card-content"><div class="card-title"><h3>Berry Nice Sundae</h3><span class="price">$8</span></div><p>Vanilla bean scoops, berry compote, and a little crunchy magic.</p><button class="add-button" type="button" data-item="Berry Nice Sundae">Add to cart <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="menu-card" data-category="veg">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80" alt="Fresh pasta with herbs and tomato"><span class="category-tag">Veggie</span></div>
+            <div class="card-content"><div class="card-title"><h3>Tomato Hug Pasta</h3><span class="price">$14</span></div><p>Twisty pasta tossed in slow-cooked tomato sauce with fresh basil.</p><button class="add-button" type="button" data-item="Tomato Hug Pasta">Add to cart <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="menu-card" data-category="non-veg">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="Juicy grilled burger with fresh toppings"><span class="category-tag tag-coral">Non-veg</span></div>
+            <div class="card-content"><div class="card-title"><h3>Big Hug Burger</h3><span class="price">$15</span></div><p>Grilled beef, melty cheese, crisp lettuce, and house-made pickles.</p><button class="add-button" type="button" data-item="Big Hug Burger">Add to cart <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="menu-card" data-category="dessert">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Chocolate cake topped with chocolate frosting"><span class="category-tag tag-lilac">Dessert</span></div>
+            <div class="card-content"><div class="card-title"><h3>Choco Cloud Cake</h3><span class="price">$9</span></div><p>Soft chocolate cake, silky frosting, and a sprinkle of happy.</p><button class="add-button" type="button" data-item="Choco Cloud Cake">Add to cart <span aria-hidden="true">+</span></button></div>
+          </article>
+          <!-- New menu additions -->
+          <article class="menu-card" data-category="veg">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=800&q=80" alt="Avocado toast topped with fresh herbs"><span class="category-tag">Veggie</span></div>
+            <div class="card-content"><div class="card-title"><h3>Avocado Day Toast</h3><span class="price">$11</span></div><p>Crunchy sourdough, smashed avocado, chili flakes, and lemon.</p><button class="add-button" type="button" data-item="Avocado Day Toast">Add to cart <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="menu-card" data-category="dessert">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="Creamy panna cotta with fresh berries"><span class="category-tag tag-lilac">Dessert</span></div>
+            <div class="card-content"><div class="card-title"><h3>Peachy Keen Panna Cotta</h3><span class="price">$8</span></div><p>Vanilla panna cotta with juicy peaches and a honey drizzle.</p><button class="add-button" type="button" data-item="Peachy Keen Panna Cotta">Add to cart <span aria-hidden="true">+</span></button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=85" alt="A chef preparing a fresh meal in a bright kitchen">
+          <div class="about-badge"><span>EST.</span><strong>2018</strong><span>WITH LOVE</span></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">A LITTLE ABOUT US</p>
+          <h2>Good food.<br><span>Good people.</span><br>Good days.</h2>
+          <p>We started The Little Ladle with one simple idea: food tastes better when it brings people together. So we cook with seasonal ingredients, keep things unfussy, and always save you a seat.</p>
+          <p>Come as you are. Leave a little happier.</p>
+          <a class="text-link" href="#contact">Come say hello <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+          <h2>Let's make<br>it <span>delicious.</span></h2>
+          <p>Planning a visit or placing an order? Send us a note and our friendly team will be in touch.</p>
+          <div class="contact-detail"><span class="detail-icon" aria-hidden="true">⌖</span><p><strong>Find our little spot</strong><br>24 Garden Lane, Sunnyville</p></div>
+          <div class="contact-detail"><span class="detail-icon" aria-hidden="true">♡</span><p><strong>Come by anytime</strong><br>Every day, 11am – 9pm</p></div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <h3>Drop us a line</h3>
+          <p class="form-intro">We'll get back to you as soon as we can.</p>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="e.g. Jamie Lee" required minlength="2">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">What's on your mind?</label>
+          <textarea id="message" name="message" rows="4" placeholder="A reservation, an order, or just a hello..." required minlength="10"></textarea>
+          <button class="button button-primary form-submit" type="submit">Send your message <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✦</span><span>The Little <strong>Ladle</strong></span></a>
+      <p>Made with a full heart and a happy spoon. © <span id="year"></span> The Little Ladle</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
